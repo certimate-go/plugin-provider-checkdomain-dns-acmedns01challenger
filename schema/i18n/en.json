@@ -1,0 +1,7 @@
+{
+  "plugin.checkdomain-dns.name": "Checkdomain",
+  "plugin.checkdomain-dns.description": "ACME DNS-01 via Checkdomain.",
+  "plugin.checkdomain-dns.access.token": "API token",
+  "plugin.checkdomain-dns.config.endpoint": "API endpoint URL, defaults to https://api.checkdomain.de",
+  "plugin.checkdomain-dns.config.httpTimeout": "API request timeout in seconds"
+}

@@ -1,0 +1,7 @@
+{
+  "plugin.checkdomain-dns.name": "Checkdomain",
+  "plugin.checkdomain-dns.description": "通过 Checkdomain 完成 ACME DNS-01 验证。",
+  "plugin.checkdomain-dns.access.token": "令牌",
+  "plugin.checkdomain-dns.config.endpoint": "端点",
+  "plugin.checkdomain-dns.config.httpTimeout": "HTTP 超时"
+}

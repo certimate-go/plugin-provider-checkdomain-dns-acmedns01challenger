@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "checkdomain-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "endpoint",
+        "valueType": "text",
+        "labelKey": "plugin.checkdomain-dns.config.endpoint",
+        "inputType": "url"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.checkdomain-dns.config.httpTimeout"
+      }
+    ]
+  }
+}
